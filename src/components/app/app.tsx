@@ -43,36 +43,29 @@ export const App = () => {
     setState((prev) => ({ ...prev, selectedYear: year }));
   }, []);
 
-  const handleSortFieldChange = useCallback((field: 'name' | 'population') => {
+  const handleSortFieldChange = (field: 'name' | 'population') => {
     setState((prev) => ({ ...prev, sortField: field }));
-  }, []);
+  };
 
-  const handleSortOrderToggle = useCallback(() => {
+  const handleSortOrderToggle = () => {
     setState((prev) => ({
       ...prev,
       sortOrder: prev.sortOrder === 'asc' ? 'desc' : 'asc',
     }));
-  }, []);
+  };
 
-  const handleColumnToggle = useCallback((column: string) => {
+  const handleColumnToggle = (column: string) => {
     setState((prev) => ({
       ...prev,
       selectedColumns: prev.selectedColumns.includes(column)
         ? prev.selectedColumns.filter((c) => c !== column)
         : [...prev.selectedColumns, column],
     }));
-  }, []);
+  };
 
-  const handleModalToggle = useCallback(() => {
+  const handleModalToggle = () => {
     setState((prev) => ({ ...prev, isColumnModalOpen: !prev.isColumnModalOpen }));
-  }, []);
-
-  const handleSortFieldSelectChange = useCallback(
-    (e: React.ChangeEvent<HTMLSelectElement>) => {
-      handleSortFieldChange(e.target.value as 'name' | 'population');
-    },
-    [handleSortFieldChange]
-  );
+  };
 
   if (isLoading) {
     return <LoadingSpinner />;
@@ -99,7 +92,7 @@ export const App = () => {
           <label className={styles.sortLabel}>Sort by:</label>
           <select
             value={state.sortField}
-            onChange={handleSortFieldSelectChange}
+            onChange={(e) => handleSortFieldChange(e.target.value as 'name' | 'population')}
             className={styles.sortSelect}
           >
             <option value="population">Population</option>
