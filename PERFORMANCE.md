@@ -24,7 +24,7 @@
 
 ### Interaction D: Toggle column
 
-- **Commit duration**: 185.6 s
+- **Commit duration**: 185.6 ms
 - **Render duration**: 185.6 ms
 - **Screenshot**: ![screenshot](screenshots/baseline/toggle-column.png)
 
@@ -32,34 +32,34 @@
 
 ### Interaction A: Sort countries
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
+- **Commit duration**: 13.3 ms
+- **Render duration**: 13.3 ms
 - **Screenshot**: ![screenshot](screenshots/optimized/sort-countries.png)
 
 ### Interaction B: Search countries
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
+- **Commit duration**: 13.9 ms
+- **Render duration**: 13.9 ms
 - **Screenshot**: ![screenshot](screenshots/optimized/search-countries.png)
 
 ### Interaction C: Change year
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
+- **Commit duration**: 35 ms
+- **Render duration**: 35 ms
 - **Screenshot**: ![screenshot](screenshots/optimized/change-year.png)
 
 ### Interaction D: Toggle column
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
+- **Commit duration**: 23 ms
+- **Render duration**: 23 ms
 - **Screenshot**: ![screenshot](screenshots/optimized/toggle-column.png)
 
 ## Summary of Improvements
 
 | Interaction      | Baseline (ms) | Optimized (ms) | Improvement |
 | ---------------- | ------------- | -------------- | ----------- |
-| Sort countries   | \_\_\_        | \_\_\_         | \_\_\_%     |
-| Search countries | \_\_\_        | \_\_\_         | \_\_\_%     |
-| Change year      | \_\_\_        | \_\_\_         | \_\_\_%     |
-| Toggle column    | \_\_\_        | \_\_\_         | \_\_\_%     |
-| **Average**      | **\_\_\_**    | **\_\_\_**     | **\_\_\_%** |
+| Sort countries   | 184           | 13.3           | 1380 %      |
+| Search countries | 190           | 13.9           | 1367 %      |
+| Change year      | 203.6         | 35             | 580 %       |
+| Toggle column    | 185           | 20.3           | 911 %       |
+| **Average**      | **190**       | **20.6**       | **1059 %**  |
